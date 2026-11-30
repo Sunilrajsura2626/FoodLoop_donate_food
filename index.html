@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodLoop</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <header>
+        <h2>🍃 FoodLoop</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#foods">Available Food</a>
+            <a href="#donate">Donate Food</a>
+            <a href="/cart.html">🛒 My Cart</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+
+    <div class="hero-content">
+        <h1 id="typingTitle"></h1>
+
+        <h3 id="typingText"> </h3> <br>
+
+        <a href="#foods">Explore Food</a>
+    </div>
+
+</section>
+ 
+    </section>
+
+    <section id="foods">
+
+        <h2>Available Food</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search food..."
+        >
+
+        <div id="foodContainer"></div>
+
+    </section>
+
+    <section id="donate">
+
+        <h2>Donate Your Food</h2>
+
+        <form id="donationForm">
+
+            <input
+                type="text"
+                id="foodName"
+                placeholder="Food Name"
+                required
+            >
+
+            <select id="foodCategory" required>
+                <option value="">Select Category</option>
+                <option value="Veg">Veg</option>
+                <option value="Non-Veg">Non-Veg</option>
+                <option value="Bakery">Bakery</option>
+            </select>
+
+            <input
+                type="text"
+                id="foodQuantity"
+                placeholder="Quantity"
+                required
+            >
+
+            <input
+                type="text"
+                id="foodLocation"
+                placeholder="Address"
+                required
+            >
+
+            <button type="submit">Donate Food</button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <h3>FoodLoop 🍃</h3>
+        <p>Share Food. Spread Love. Reduce Waste.</p>
+    </footer>
+
+    <script src="/script.js"></script>
+
+</body>
+</html>
